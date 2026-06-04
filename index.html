@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HearU — AI-платформа для создания визуальных, структурированных и интерактивных уроков для глухих и слабослышащих учеников.">
+  <title>HearU — AI-платформа инклюзивного образования</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="navbar-brand">Hear<span>U</span></a>
+      <ul class="navbar-links" id="navLinks">
+        <li><a href="#problem">Проблема</a></li>
+        <li><a href="#research">Исследование</a></li>
+        <li><a href="#solution">Решение</a></li>
+        <li><a href="#roadmap">Roadmap</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          <span class="gradient-text">HearU</span>
+        </h1>
+        <p class="hero-description">
+          AI-платформа, которая превращает школьный материал в визуальные, структурированные и интерактивные уроки для глухих и слабослышащих учеников.
+        </p>
+        <div class="hero-buttons">
+          <a href="#solution" class="btn btn-primary">Подробнее</a>
+          <a href="#contact" class="btn btn-outline">Связаться</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-image-wrapper">
+          <img src="assets/hearu-brand.jpg" alt="HearU — AI-платформа инклюзивного образования" loading="eager">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROBLEM ===== -->
+  <section class="problem" id="problem">
+    <div class="container">
+      <div class="problem-content animate-on-scroll">
+        <span class="section-label">Проблема</span>
+        <h2 class="section-title">Одинаковая программа.<br>Неодинаковый доступ.</h2>
+        <p class="section-subtitle">
+          Глухие и слабослышащие ученики обучаются по общей школьной программе, но материалы не адаптированы под их особенности восприятия. Сложные тексты, отсутствие визуальных объяснений и недостаток специализированного контента создают серьёзные барьеры.
+        </p>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-grid animate-on-scroll">
+        <div class="stat-card">
+          <div class="stat-number" data-target="4000">0</div>
+          <div class="stat-description">детей с нарушением слуха в Казахстане</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="1300">0</div>
+          <div class="stat-description">учеников 13–18 лет (официальная оценка)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="10000">0</div>
+          <div class="stat-description">учеников (экспертная оценка)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-target="1500000000">0</div>
+          <div class="stat-description">людей с нарушениями слуха в мире</div>
+        </div>
+      </div>
+
+      <!-- Barriers -->
+      <div class="animate-on-scroll">
+        <h3 style="font-size: 1.375rem; font-weight: 800; margin-bottom: 24px; color: var(--text-primary);">Почему система не работает</h3>
+        <div class="barriers-grid">
+          <div class="barrier-item">
+            <div class="barrier-icon">📚</div>
+            <div class="barrier-text">Одинаковые учебники для всех учеников</div>
+          </div>
+          <div class="barrier-item">
+            <div class="barrier-icon">🚫</div>
+            <div class="barrier-text">Почти нет адаптированных материалов</div>
+          </div>
+          <div class="barrier-item">
+            <div class="barrier-icon">✍️</div>
+            <div class="barrier-text">Учителя адаптируют материалы вручную</div>
+          </div>
+          <div class="barrier-item">
+            <div class="barrier-icon">🔇</div>
+            <div class="barrier-text">Обучение основано на тексте и устной речи</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Highlight stat -->
+      <div class="highlight-stat animate-on-scroll">
+        <div class="number">88,9%</div>
+        <div class="text">учеников испытывают трудности без адаптации материалов</div>
+      </div>
+
+      <!-- Quote -->
+      <div class="quote-block animate-on-scroll">
+        <p class="quote-text">
+          Доступ к инклюзивному образованию не всегда означает получение качественного образования, учитывающего индивидуальные потребности учащихся.
+        </p>
+        <p class="quote-author">— UNICEF</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESEARCH ===== -->
+  <section class="research" id="research">
+    <div class="container">
+      <div class="research-header animate-on-scroll">
+        <span class="section-label">Исследование</span>
+        <h2 class="section-title">Данные от 22 учеников</h2>
+        <p class="section-subtitle">
+          Мы опросили 22 ученика с нарушениями слуха, чтобы понять, какие форматы обучения наиболее эффективны.
+        </p>
+      </div>
+
+      <!-- Charts -->
+      <div class="charts-grid">
+        <!-- Tools Chart -->
+        <div class="chart-card animate-on-scroll">
+          <h3 class="chart-title">Инструменты обучения</h3>
+          <div class="chart-container">
+            <canvas id="toolsChart"></canvas>
+          </div>
+        </div>
+
+        <!-- Perception Chart -->
+        <div class="chart-card animate-on-scroll">
+          <h3 class="chart-title">Восприятие информации</h3>
+          <div class="chart-container">
+            <canvas id="perceptionChart"></canvas>
+          </div>
+        </div>
+
+        <!-- Subjects Chart (bar) -->
+        <div class="chart-card animate-on-scroll">
+          <h3 class="chart-title">Сложные предметы</h3>
+          <div class="chart-container">
+            <canvas id="subjectsChart"></canvas>
+          </div>
+        </div>
+
+        <!-- Desired Format Chart -->
+        <div class="chart-card animate-on-scroll">
+          <h3 class="chart-title">Желаемый формат обучения</h3>
+          <div class="chart-container">
+            <canvas id="formatChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Insights -->
+      <div class="insights-grid animate-on-scroll">
+        <div class="insight-card">
+          <div class="insight-icon">👁️</div>
+          <h4 class="insight-title">Визуальная поддержка</h4>
+          <p class="insight-text">Визуальная поддержка критична для понимания учебного материала</p>
+        </div>
+        <div class="insight-card">
+          <div class="insight-icon">🧮</div>
+          <h4 class="insight-title">Абстрактные предметы</h4>
+          <p class="insight-text">Абстрактные предметы (физика, химия, алгебра) — самые сложные</p>
+        </div>
+        <div class="insight-card">
+          <div class="insight-icon">🎬</div>
+          <h4 class="insight-title">Видео + текст</h4>
+          <p class="insight-text">Есть запрос на формат видео + текст + визуализация</p>
+        </div>
+      </div>
+
+      <!-- Comparison Table -->
+      <div class="animate-on-scroll">
+        <h3 style="font-size: 1.375rem; font-weight: 800; margin-bottom: 24px; color: var(--text-primary); text-align: center;">Сравнение платформ</h3>
+        <div class="comparison-table-wrapper">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Платформа</th>
+                <th>Видео</th>
+                <th>Текст</th>
+                <th>Жесты</th>
+                <th>Доступность</th>
+                <th>AI адаптация</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>YouTube</td>
+                <td><span class="check">✓</span></td>
+                <td><span class="cross">✗</span></td>
+                <td><span class="cross">✗</span></td>
+                <td><span class="partial">низкая</span></td>
+                <td><span class="cross">✗</span></td>
+              </tr>
+              <tr>
+                <td>ChatGPT</td>
+                <td><span class="cross">✗</span></td>
+                <td><span class="check">✓</span></td>
+                <td><span class="cross">✗</span></td>
+                <td><span class="partial">средняя</span></td>
+                <td><span class="partial">частично</span></td>
+              </tr>
+              <tr>
+                <td>Google</td>
+                <td><span class="partial">частично</span></td>
+                <td><span class="partial">частично</span></td>
+                <td><span class="cross">✗</span></td>
+                <td><span class="partial">низкая</span></td>
+                <td><span class="cross">✗</span></td>
+              </tr>
+              <tr class="highlight-row">
+                <td>HearU</td>
+                <td><span class="check">✓</span></td>
+                <td><span class="check">✓</span></td>
+                <td><span class="check">✓</span></td>
+                <td><span class="check">высокая</span></td>
+                <td><span class="check">✓</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOLUTION ===== -->
+  <section class="solution" id="solution">
+    <div class="container">
+      <div class="solution-header animate-on-scroll">
+        <span class="section-label">Наше решение</span>
+        <h2 class="section-title">Как работает HearU</h2>
+        <p class="section-subtitle">
+          AI-платформа, которая превращает школьный материал в структурированные, визуальные и интерактивные уроки.
+        </p>
+      </div>
+
+      <div class="steps-grid animate-on-scroll">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h3 class="step-title">Выбор темы</h3>
+          <p class="step-text">Ученик выбирает предмет и тему урока из школьной программы</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h3 class="step-title">Разбиение на блоки</h3>
+          <p class="step-text">AI разбивает материал на смысловые блоки для лучшего усвоения</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h3 class="step-title">Упрощение</h3>
+          <p class="step-text">Сложный текст адаптируется и дополняется визуализацией</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <h3 class="step-title">Создание урока</h3>
+          <p class="step-text">Генерация интерактивного урока с видео, текстом и визуалами</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">5</div>
+          <h3 class="step-title">Тестирование</h3>
+          <p class="step-text">Проверка знаний через адаптированные тесты и задания</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">6</div>
+          <h3 class="step-title">AI-ассистент</h3>
+          <p class="step-text">Персональная помощь и объяснения от AI в реальном времени</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ROADMAP ===== -->
+  <section class="roadmap" id="roadmap">
+    <div class="container">
+      <div class="roadmap-header animate-on-scroll">
+        <span class="section-label">Roadmap</span>
+        <h2 class="section-title">План развития</h2>
+        <p class="section-subtitle">Поэтапное развитие платформы от MVP до масштабирования</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Лето 2026</div>
+          <h3 class="timeline-title">MVP 2.0</h3>
+          <ul class="timeline-list">
+            <li>Разработка платформы</li>
+            <li>AI-адаптация контента</li>
+            <li>Базовые интерактивные уроки</li>
+          </ul>
+        </div>
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Осень 2026</div>
+          <h3 class="timeline-title">Пилот</h3>
+          <ul class="timeline-list">
+            <li>Тестирование в школах</li>
+            <li>Сбор обратной связи</li>
+          </ul>
+        </div>
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Зима 2026</div>
+          <h3 class="timeline-title">Оценка</h3>
+          <ul class="timeline-list">
+            <li>Экспертная проверка</li>
+            <li>Улучшение системы</li>
+          </ul>
+        </div>
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">Весна 2027</div>
+          <h3 class="timeline-title">Масштабирование</h3>
+          <ul class="timeline-list">
+            <li>Расширение предметов</li>
+            <li>Внедрение в школы</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-header animate-on-scroll">
+        <span class="section-label">Контакты</span>
+        <h2 class="section-title">Свяжитесь с нами</h2>
+        <p class="section-subtitle">Готовы к сотрудничеству? Напишите нам!</p>
+      </div>
+
+      <div class="contact-grid animate-on-scroll">
+        <a href="mailto:medim3088@gmail.com" class="contact-card" id="contact-email">
+          <div class="contact-icon">✉️</div>
+          <div class="contact-info">
+            <h4>Email</h4>
+            <p>medim3088@gmail.com</p>
+          </div>
+        </a>
+        <a href="https://t.me/nmedisna" target="_blank" rel="noopener" class="contact-card" id="contact-telegram">
+          <div class="contact-icon">💬</div>
+          <div class="contact-info">
+            <h4>Telegram</h4>
+            <p>@nmedisna</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 HearU. Все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
